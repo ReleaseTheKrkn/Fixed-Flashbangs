@@ -1,0 +1,90 @@
+{
+    "menu_id": "fixed_flashbangs_options",
+    "parent_menu_id": "blt_options",
+    "title": "fixed_flashbangs_menu_title",
+    "description": "fixed_flashbangs_menu_desc",
+    "items": [
+        {
+            "type": "multiple_choice",
+            "id": "fixed_flashbangs_color_mode",
+            "title": "fixed_flashbangs_color_mode_title",
+            "description": "fixed_flashbangs_color_mode_desc",
+            "callback": "FixedFlashbangsSetColorMode",
+            "value": "waypoint_color_mode",
+            "default_value": "hud",
+            "items": [
+                "fixed_flashbangs_color_mode_hud",
+                "fixed_flashbangs_color_mode_custom"
+            ],
+            "item_values": [
+                "hud",
+                "custom"
+            ],
+            "localized_items": true,
+            "priority": 50
+        },
+        {
+            "type": "divider",
+            "size": 16,
+            "priority": 45
+        },
+        {
+            "type": "slider",
+            "id": "fixed_flashbangs_color_red",
+            "title": "fixed_flashbangs_color_red_title",
+            "description": "fixed_flashbangs_color_red_desc",
+            "callback": "FixedFlashbangsSetRed",
+            "value": "waypoint_color_red",
+            "default_value": 255,
+            "min": 0,
+            "max": 255,
+            "step": 1,
+            "show_value": true,
+            "display_precision": 0,
+            "priority": 40
+        },
+        {
+            "type": "slider",
+            "id": "fixed_flashbangs_color_green",
+            "title": "fixed_flashbangs_color_green_title",
+            "description": "fixed_flashbangs_color_green_desc",
+            "callback": "FixedFlashbangsSetGreen",
+            "value": "waypoint_color_green",
+            "default_value": 166,
+            "min": 0,
+            "max": 255,
+            "step": 1,
+            "show_value": true,
+            "display_precision": 0,
+            "priority": 30
+        },
+        {
+            "type": "slider",
+            "id": "fixed_flashbangs_color_blue",
+            "title": "fixed_flashbangs_color_blue_title",
+            "description": "fixed_flashbangs_color_blue_desc",
+            "callback": "FixedFlashbangsSetBlue",
+            "value": "waypoint_color_blue",
+            "default_value": 0,
+            "min": 0,
+            "max": 255,
+            "step": 1,
+            "show_value": true,
+            "display_precision": 0,
+            "priority": 20
+        },
+        {
+            "type": "divider",
+            "size": 16,
+            "priority": 18
+        },
+        {
+            "type": "button",
+            "id": "fixed_flashbangs_reset",
+            "title": "fixed_flashbangs_reset_title",
+            "description": "fixed_flashbangs_reset_desc",
+            "callback": "FixedFlashbangsResetSettings",
+            "priority": 16
+        }
+    ]
+}

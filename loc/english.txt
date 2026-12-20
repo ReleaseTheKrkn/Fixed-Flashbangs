@@ -1,0 +1,20 @@
+{
+    "fixed_flashbangs_menu_title": "Fixed Flashbangs",
+    "fixed_flashbangs_menu_desc": "Settings for the warning marker on nearby flashbangs.",
+    "fixed_flashbangs_color_mode_title": "Waypoint Color",
+    "fixed_flashbangs_color_mode_desc": "Follow HUD uses the same colors as your other waypoints, whether you use the normal HUD or a HUD mod. Custom RGB uses the color from the sliders below.",
+    "fixed_flashbangs_color_mode_hud": "Follow HUD (Default)",
+    "fixed_flashbangs_color_mode_custom": "Custom RGB",
+    "fixed_flashbangs_color_red_title": "Custom Red",
+    "fixed_flashbangs_color_red_desc": "How much red is in the Custom RGB color (0-255).",
+    "fixed_flashbangs_color_green_title": "Custom Green",
+    "fixed_flashbangs_color_green_desc": "How much green is in the Custom RGB color (0-255).",
+    "fixed_flashbangs_color_blue_title": "Custom Blue",
+    "fixed_flashbangs_color_blue_desc": "How much blue is in the Custom RGB color (0-255).",
+    "fixed_flashbangs_reset_title": "Reset to Defaults",
+    "fixed_flashbangs_reset_desc": "Put every Fixed Flashbangs setting back to its default. You will be asked to confirm.",
+    "fixed_flashbangs_reset_confirm_title": "Reset to Defaults?",
+    "fixed_flashbangs_reset_confirm_text": "Every Fixed Flashbangs setting will go back to its default value. This cannot be undone.",
+    "fixed_flashbangs_reset_confirm_yes": "Reset",
+    "fixed_flashbangs_reset_confirm_no": "Cancel"
+}
